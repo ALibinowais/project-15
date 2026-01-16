@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <h1>My Awesome Website</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#counters" class="nav-link">Stats</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="darkModeBtn">🌙</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h2>Welcome to My Website</h2>
+            <p>Learn, Explore, and Build amazing things with web development!</p>
+            <button id="greetBtn">Say Hello</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="animate fade-in">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm passionate about creating beautiful and functional websites using HTML, CSS, and JavaScript.</p>
+            <div class="cards">
+                <div class="card slide-up">
+                    <h3>Passionate</h3>
+                    <p>I love coding and learning new web technologies.</p>
+                </div>
+                <div class="card slide-up">
+                    <h3>Creative</h3>
+                    <p>I enjoy designing visually appealing and user-friendly websites.</p>
+                </div>
+                <div class="card slide-up">
+                    <h3>Curious</h3>
+                    <p>I explore new tools, frameworks, and trends in web development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="animate fade-in">
+        <div class="container">
+            <h2>My Services</h2>
+            <div class="cards">
+                <div class="card hover-scale">
+                    <h3>Web Design</h3>
+                    <p>Creating beautiful layouts and responsive designs.</p>
+                </div>
+                <div class="card hover-scale">
+                    <h3>Web Development</h3>
+                    <p>Building dynamic and interactive websites using JS and frameworks.</p>
+                </div>
+                <div class="card hover-scale">
+                    <h3>Consulting</h3>
+                    <p>Helping businesses plan their online presence effectively.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="animate fade-in">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <img src="https://via.placeholder.com/300" alt="Gallery Image 1" class="lightbox">
+                <img src="https://via.placeholder.com/300" alt="Gallery Image 2" class="lightbox">
+                <img src="https://via.placeholder.com/300" alt="Gallery Image 3" class="lightbox">
+                <img src="https://via.placeholder.com/300" alt="Gallery Image 4" class="lightbox">
+                <img src="https://via.placeholder.com/300" alt="Gallery Image 5" class="lightbox">
+                <img src="https://via.placeholder.com/300" alt="Gallery Image 6" class="lightbox">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Carousel -->
+    <section id="testimonials" class="animate fade-in">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="carousel">
+                <div class="carousel-item active">
+                    <p>"Amazing work! Highly professional and creative."</p>
+                    <h4>- Sarah J.</h4>
+                </div>
+                <div class="carousel-item">
+                    <p>"Helped me build my online presence from scratch."</p>
+                    <h4>- Michael K.</h4>
+                </div>
+                <div class="carousel-item">
+                    <p>"Fast, responsive, and very knowledgeable."</p>
+                    <h4>- Emma W.</h4>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button id="prev">⬅️</button>
+                <button id="next">➡️</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counters Section -->
+    <section id="counters" class="animate fade-in">
+        <div class="container">
+            <h2>Our Achievements</h2>
+            <div class="cards">
+                <div class="card counter-card">
+                    <h3 id="projects">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="card counter-card">
+                    <h3 id="clients">0</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="card counter-card">
+                    <h3 id="awards">0</h3>
+                    <p>Awards Won</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="animate fade-in">
+        <div class="container">
+            <h2>Pricing Plans</h2>
+            <div class="cards">
+                <div class="card hover-scale">
+                    <h3>Basic</h3>
+                    <p>$49 / month</p>
+                    <p>Simple website with 3 pages</p>
+                    <button>Select</button>
+                </div>
+                <div class="card hover-scale">
+                    <h3>Standard</h3>
+                    <p>$99 / month</p>
+                    <p>Up to 10 pages + basic SEO</p>
+                    <button>Select</button>
+                </div>
+                <div class="card hover-scale">
+                    <h3>Premium</h3>
+                    <p>$199 / month</p>
+                    <p>Full website + advanced SEO + support</p>
+                    <button>Select</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="animate fade-in">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <p id="formResponse"></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>About</h3>
+                <p>We are passionate web developers creating modern websites.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Email: info@mywebsite.com</p>
+                <p>Phone: +1 234 567 890</p>
+                <p>Address: 123 Web Street, City</p>
+            </div>
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <form id="newsletterForm">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <div class="social-links">
+                    <a href="#">🌐</a>
+                    <a href="#">🐦</a>
+                    <a href="#">📸</a>
+                    <a href="#">💼</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 My Awesome Website | Designed with ❤️ | <a href="#">Back to Top ⬆️</a></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop">⬆️</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,597 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    background-color: #4caf50;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#darkModeBtn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: url("https://via.placeholder.com/1200x400") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    color: #4caf50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+footer .social-links {
+    margin-top: 10px;
+}
+
+footer .social-links a {
+    margin: 0 10px;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* Back to Top Button */
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+    font-size: 20px;
+    display: none;
+    cursor: pointer;
+    border: none;
+    border-radius: 50%;
+    background-color: #4caf50;
+    color: white;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #ddd;
+}
+
+body.dark-mode header {
+    background-color: #222;
+}
+
+body.dark-mode .card {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode footer {
+    background-color: #222;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #fff;
+    padding: 50px 20px 20px 20px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #4caf50;
+    text-decoration: underline;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+}
+
+.footer-column {
+    flex: 1 1 220px;
+}
+
+.footer-column h3 {
+    margin-bottom: 15px;
+    color: #4caf50;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.footer-column form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-column input[type="email"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.footer-column button {
+    padding: 10px;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.footer-column button:hover {
+    background-color: #45a049;
+}
+
+/* Social links */
+.footer-column .social-links {
+    margin-top: 15px;
+}
+
+.footer-column .social-links a {
+    margin-right: 10px;
+    font-size: 20px;
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.footer-column .social-links a:hover {
+    transform: scale(1.2);
+}
+
+/* Footer bottom */
+.footer-bottom {
+    border-top: 1px solid #444;
+    margin-top: 30px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.footer-bottom a {
+    color: #4caf50;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Footer */
+@media (max-width: 900px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/* Make About Me section content centered */
+/* Space between About Me text and cards */
+#about .container p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    /* space between text and cards */
+}
+
+/* Optional: add some space between cards themselves */
+#about .cards {
+    gap: 30px;
+    /* space between each card */
+    justify-content: center;
+    /* center cards horizontally */
+}
+
+/* Responsive adjustments for cards and sections */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    /* Center cards horizontally */
+}
+
+.card {
+    width: 250px;
+    /* fixed width for desktop */
+    transition: transform 0.3s;
+}
+
+/* Gallery grid responsive */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Hero Section responsive */
+.hero .hero-content {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Footer responsive adjustments */
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.footer-column {
+    flex: 1 1 220px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 900px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/* Small mobile adjustments */
+@media (max-width: 500px) {
+    .card {
+        width: 90%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+/* Scroll animations */
+.animate {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Card hover effects */
+.card.hover-scale:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Hero button hover */
+.hero button:hover {
+    transform: scale(1.05);
+    background-color: #45a049;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Gallery lightbox hover */
+.gallery-grid img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+/* Carousel animation */
+.carousel-item {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.carousel-item.active {
+    opacity: 1;
+}
+
+/* Counter animation */
+.counter-card h3 {
+    font-size: 2.5rem;
+    transition: all 1s ease;
+}
+
+/* Back to top animation */
+#backToTop {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    display: none;
+    background-color: #4caf50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    transition: opacity 0.5s, transform 0.3s;
+}
+
+#backToTop.show {
+    display: block;
+    opacity: 1;
+}
+
+#backToTop:hover {
+    transform: scale(1.2);
+}
+
+/* Lightbox overlay */
+.lightbox-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease;
+    z-index: 9999;
+}
+
+.lightbox-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox-overlay img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Testimonials Section Centering */
+#testimonials {
+    text-align: center;
+    /* center the headings and text */
+    padding: 60px 20px;
+}
+
+#testimonials h2 {
+    margin-bottom: 40px;
+}
+
+/* Carousel items */
+.carousel {
+    position: relative;
+    max-width: 700px;
+    margin: auto;
+    /* center carousel */
+    overflow: hidden;
+}
+
+.carousel-item {
+    display: none;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.carousel-item.active {
+    display: block;
+}
+
+/* Carousel navigation buttons */
+.carousel-controls {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    /* center buttons */
+    gap: 20px;
+}
+
+.carousel-controls button {
+    padding: 10px 15px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.carousel-controls button:hover {
+    background-color: #45a049;
+    transform: scale(1.1);
+}
+
+/* Testimonial text and author */
+.carousel-item p {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.carousel-item h4 {
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .carousel-item {
+        font-size: 16px;
+    }
+
+    .carousel-controls button {
+        padding: 8px 12px;
+    }
+}
